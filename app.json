@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Granite Maze",
+    "slug": "granite-maze",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#1a1208"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourname.granitemaze"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1208"
+      },
+      "package": "com.yourname.granitemaze"
+    },
+    "plugins": [
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Allow Granite Maze to use your device motion for ball control."
+        }
+      ]
+    ]
+  }
+}

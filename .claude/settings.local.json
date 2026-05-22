@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__obsidian__get_workspace_files",
+      "Bash(dir j:/CodingProjects/marble-ball/)",
+      "Bash(dir \"j:\\\\CodingProjects\\\\marble-ball\")"
+    ]
+  }
+}
